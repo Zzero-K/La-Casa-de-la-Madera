@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Información -->
+    <meta name="author" content="Keira">
+    <meta name="description"
+        content="La Casa de la Madera es una carpintería familiar especializada en muebles a medida, cocinas, closets, puertas y proyectos personalizados en madera.">
+    <meta name="keywords"
+        content="carpintería, muebles, cocinas, closets, puertas, muebles a medida, madera, Arequipa">
+    <!-- Título -->
+    <title>La Casa de la Madera | Carpintería en Arequipa</title>
+    <!-- Favicon -->
+    <link rel="icon" href="dist/image/favicon.ico" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="../dist/css/bootstrap.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Estilos -->
+    <link rel="stylesheet" href="../dist/css/mystyle.css">
+    </head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="../index.html">
+                <img src="../dist/image/logo.png" alt="Logo La Casa de la Madera" class="logo">
+                <span class="brand-name">La Casa de la Madera</span>
+            </a>
+            <!-- Botón responsive -->
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Menú -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../page/nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../page/productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../page/servicios.html">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../page/contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Banner -->
+    <section class="page-banner">
+        <div class="banner-overlay">
+            <div class="container h-100">
+                <div class="row h-100 align-items-center justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <h1 class="banner-title">
+                            Contacto
+                        </h1>
+                        <p class="banner-text">
+                            Estamos listos para ayudarte con tu próximo proyecto.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contacto -->
+    <section class="contact py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Información -->
+                <div class="col-lg-5">
+                    <h2 class="section-title">
+                        Contáctanos
+                    </h2>
+                    <p class="section-text mb-4">
+                        Si tienes alguna consulta o deseas solicitar una cotización, estaremos encantados de ayudarte.
+                    </p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <div>
+                                <h5>Teléfono</h5>
+                                <p>+51 992 718 117</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <div>
+                                <h5>Correo</h5>
+                                <p>lacasadelamadera@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <div>
+                                <h5>Dirección</h5>
+                                <p>Dist. Socabaya, Urb. Bellapampa, Arequipa - Perú</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="bi bi-clock-fill"></i>
+                            <div>
+                                <h5>Horario</h5>
+                                <p>Lunes a Sábado<br>8:00 a.m. - 6:00 p.m.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Formulario -->
+                <div class="col-lg-7">
+                    <form class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <input type="text"
+                                    class="form-control"
+                                    placeholder="Nombre completo">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <input type="email"
+                                    class="form-control"
+                                    placeholder="Correo electrónico">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel"
+                                class="form-control"
+                                placeholder="Teléfono">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control"
+                                rows="6"
+                                placeholder="Escribe tu mensaje"></textarea>
+                        </div>
+                        <button class="btn btn-primary btn-lg">
+                            Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Ubicación -->
+    <section class="map py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">
+                    Nuestra ubicación
+                </h2>
+                <p class="section-text">
+                    Visítanos o contáctanos para conocer más sobre nuestros servicios.
+                </p>
+            </div>
+            <div class="ratio ratio-16x9">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d509.42613227913426!2d-71.53727379171539!3d-16.4488329032002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91424acd454d886f%3A0xb461a6cf84eb38a1!2sAtahualpa%20200%2C%20Arequipa%2004012!5e0!3m2!1ses-419!2spe!4v1783034272592!5m2!1ses-419!2spe"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer pt-5">
+        <div class="container">
+            <div class="row gy-4">
+                <!-- Empresa -->
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="../dist/image/logo.png"
+                            alt="Logo"
+                            class="footer-logo">
+                        <h4 class="ms-3 mb-0">
+                            La Casa de la Madera
+                        </h4>
+                    </div>
+                    <p>
+                        Fabricamos muebles a medida con materiales de calidad,
+                        ofreciendo soluciones para hogares, oficinas y negocios.
+                    </p>
+                </div>
+                <!-- Enlaces -->
+                <div class="col-lg-3">
+                    <h5>Enlaces</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="page/nosotros.html">Nosotros</a></li>
+                        <li><a href="page/productos.html">Productos</a></li>
+                        <li><a href="page/servicios.html">Servicios</a></li>
+                        <li><a href="page/contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <!-- Contacto -->
+                <div class="col-lg-3">
+                    <h5>Contacto</h5>
+                    <p>📞 +51 992 718 117</p>
+                    <p>📧 lacasadelamadera@gmail.com</p>
+                    <p>📍 Socabaya, Arequipa</p>
+                </div>
+                <!-- Redes -->
+                <div class="col-lg-2">
+                    <h5>Síguenos</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center pb-3">
+                <p class="mb-0">
+                    © 2026 La Casa de la Madera. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+        <!-- Bootstrap JS -->
+    <script src="../dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
